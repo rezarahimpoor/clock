@@ -1,0 +1,17 @@
+body {
+    background-color: #1e1e1e;
+    color: #bbff01;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock {
+    font-size: 60px;
+    letter-spacing: 5px;
+    padding: 10px;
+    border: 3px solid #96a700de;
+    border-radius: 30px;
+    box-shadow: 0 0 30px #96a700de;
+}
